@@ -104,7 +104,6 @@ venv.bak/
 .mypy_cache/
 
 # vscode
-.vscode/
 .DS_Store
 pip-wheel-metadata
 TODO.md
@@ -115,3 +114,5 @@ TODO.md
 node_modules/
 tags
 staticfiles/
+branch_structure.json
+.gitignore
